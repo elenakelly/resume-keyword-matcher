@@ -1,0 +1,4 @@
+We are hiring a Machine Learning Engineer with strong Python skills.
+You will build and deploy deep learning models (PyTorch/TensorFlow), own data preprocessing
+and feature engineering pipelines, and collaborate with a computer vision team.
+Bonus points for Docker, scikit-learn, and experience making models more interpretable.

@@ -1,0 +1,35 @@
+python
+pytorch
+tensorflow
+scikit-learn
+pandas
+numpy
+sql
+git
+java
+c#
+docker
+jupyter
+matlab
+unity
+computer vision
+deep learning
+machine learning
+neuro-symbolic ai
+explainability
+interpretable ai
+data preprocessing
+feature engineering
+synthetic data
+real-world data alignment
+object detection
+information retrieval
+text mining
+knowledge graphs
+autonomous robotic systems
+image
+video
+early threat detection
+experiments
+defense applications
+reasoning
